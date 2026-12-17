@@ -1,4 +1,4 @@
-👋 Olá, eu sou Erica Santos!
+👋 Olá, eu Erica Santos!
 
 💻 Desenvolvedora Front-End em formação | Programa Trilhas +Robotic
 
